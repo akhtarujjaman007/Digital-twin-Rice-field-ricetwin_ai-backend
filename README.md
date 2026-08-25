@@ -805,3 +805,6 @@ This project was developed as an academic research project focusing on the appli
 ## 🌾 RiceTwin AI
 
 **Sense → Analyze → Predict → Synchronize → Decide**
+
+## 🌾 RiceTwin AI flutter UI Link :
+Link: https://github.com/akhtarujjaman007/Digital-twin-Rice-field-ricetwin_ai-
