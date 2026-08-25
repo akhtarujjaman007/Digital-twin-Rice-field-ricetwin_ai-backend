@@ -765,7 +765,7 @@ For permission requests, contact the author before using or modifying the projec
 
 # 👨‍💻 Author
 
-### Akhtarujjaman Siddiquee
+### Md. Akhtarujjaman Siddiquee
 
 IoT & Robotics Engineering  
 University of Frontier Technology Bangladesh
